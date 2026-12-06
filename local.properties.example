@@ -1,0 +1,7 @@
+# Copy this file to local.properties (do NOT commit local.properties)
+# Set your Android SDK location (Windows example):
+sdk.dir=C:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+
+# Public Supabase client config (NEVER put the service_role key here)
+SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
+SUPABASE_ANON_KEY=YOUR_SUPABASE_ANON_KEY

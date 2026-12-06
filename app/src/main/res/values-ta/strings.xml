@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Al-Fajr Squad</string>
+    <string name="notification_channel_id">fajr_champions_channel</string>
+    <string name="notification_channel_name">Al-Fajr Squad அறிவிப்புகள்</string>
+    <string name="notification_channel_desc">தினசரி பஜ்ர் வருகை மற்றும் 30-நாள் ஸ்வெட்டர் பரிசு அறிவிப்புகள்</string>
+
+    <!-- Common -->
+    <string name="loading">ஏற்றப்படுகிறது…</string>
+    <string name="retry">மீண்டும் முயற்சி</string>
+    <string name="refresh">புதுப்பி</string>
+    <string name="save">சேமி</string>
+    <string name="cancel">ரத்து</string>
+    <string name="close">மூடு</string>
+    <string name="done">முடிந்தது</string>
+    <string name="confirm">உறுதி செய்</string>
+    <string name="back">பின்செல்</string>
+    <string name="edit">திருத்து</string>
+    <string name="search">தேடு</string>
+    <string name="copy">நகலெடு</string>
+    <string name="copied">நகலெடுக்கப்பட்டது</string>
+    <string name="logout">வெளியேறு</string>
+    <string name="fajr_only_badge">பஜ்ர் தொழுகை மட்டும்</string>
+    <string name="no_data">தகவல்கள் எதுவும் இல்லை.</string>
+    <string name="error_generic">தவறு ஏற்பட்டது. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="config_missing_title">Supabase அமைப்பு தேவை</string>
+    <string name="config_missing_body">local.properties கோப்பில் SUPABASE_URL மற்றும் SUPABASE_ANON_KEY சேர்த்து செயலியை மீண்டும் உருவாக்கவும்.</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">பஜ்ருக்கு எழுந்திருங்கள். தொடர் வருகையை உருவாக்குங்கள்.</string>
+    <string name="splash_mosque_label">ஒரு மஸ்ஜித் பஜ்ர் வருகை செயலி</string>
+
+    <!-- Login -->
+    <string name="login_title">Al-Fajr Squad வரவேற்கிறது</string>
+    <string name="login_subtitle">மஸ்ஜித் உரிமையாளர் அல்லது மாணவர் கணக்கில் உள்நுழையவும்</string>
+    <string name="email_label">மின்னஞ்சல் அல்லது மாணவர் உள்நுழைவு ஐடி</string>
+    <string name="password_label">கடவுச்சொல்</string>
+    <string name="sign_in">உள்நுழை</string>
+    <string name="no_public_signup_note">மாணவர் கணக்குகளை மஸ்ஜித் உரிமையாளர் மட்டுமே உருவாக்க முடியும். பொது பதிவு இல்லை.</string>
+    <string name="change_language">மொழி / Language</string>
+    <string name="role_owner">உரிமையாளர்</string>
+    <string name="role_student">மாணவர்</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password">கடவுச்சொல்லை மறந்துவிட்டீர்களா?</string>
+    <string name="forgot_password_title">கடவுச்சொல் மீட்டமைப்பு</string>
+    <string name="forgot_password_subtitle">கடவுச்சொல் மீட்டமைப்பு இணைப்பைப் பெற உங்கள் பதிவுசெய்த மின்னஞ்சல் முகவரியை உள்ளிடவும்.</string>
+    <string name="send_reset_link">மீட்டமைப்பு இணைப்பை அனுப்பு</string>
+    <string name="forgot_password_success_msg">அந்த மின்னஞ்சலில் கணக்கு இருந்தால், கடவுச்சொல் மீட்டமைப்பு இணைப்பு அனுப்பப்பட்டுள்ளது. தயவுசெய்து உங்கள் மின்னஞ்சல் பெட்டியைச் சரிபார்க்கவும்.</string>
+    <string name="invalid_email_error">செல்லுபடியாகும் மின்னஞ்சல் முகவரியை உள்ளிடவும்.</string>
+    <string name="back_to_login">உள்நுழைவுக்குத் திரும்பு</string>
+
+    <!-- Language Selection -->
+    <string name="language_screen_title">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="language_screen_subtitle">தமிழ் இயல்புநிலை மொழியாகும். எப்போது வேண்டுமானாலும் மாற்றலாம்.</string>
+    <string name="language_tamil">தமிழ் (Tamil)</string>
+    <string name="language_tamil_desc">மஸ்ஜித் செயலியின் இயல்புநிலை மொழி</string>
+    <string name="language_english">English</string>
+    <string name="language_english_desc">ஆங்கில மொழிக்கு மாற்றவும்</string>
+    <string name="language_continue">தொடரவும்</string>
+
+    <!-- Owner Dashboard -->
+    <string name="owner_dashboard_title">உரிமையாளர் முகப்பு</string>
+    <string name="owner_command_center">மஸ்ஜித் உரிமையாளர் கட்டுப்பாட்டு மையம்</string>
+    <string name="total_students">மொத்த மாணவர்கள்</string>
+    <string name="present_today">இன்று வந்தவர்கள்</string>
+    <string name="absent_today">இன்று வராதவர்கள்</string>
+    <string name="pending_sweaters">வழங்க வேண்டிய ஸ்வெட்டர்கள்</string>
+    <string name="today_fajr_session">இன்றைய பஜ்ர் அமர்வு</string>
+    <string name="session_open">அமர்வு திறந்துள்ளது</string>
+    <string name="session_closed">அமர்வு மூடப்பட்டது</string>
+    <string name="session_not_opened">இன்னும் திறக்கப்படவில்லை</string>
+    <string name="attendance_completion">நிறைவு: %1$d / %2$d குறிக்கப்பட்டது</string>
+    <string name="quick_actions">விரைவு செயல்கள்</string>
+    <string name="mark_fajr_attendance">பஜ்ர் வருகை குறி</string>
+    <string name="register_student">மாணவர் பதிவு</string>
+    <string name="students_list_menu">மாணவர்கள் பட்டியல்</string>
+    <string name="attendance_history_menu">வருகை வரலாறு</string>
+    <string name="sweater_rewards_menu">ஸ்வெட்டர் பரிசுகள்</string>
+    <string name="notifications_menu">அறிவிப்புகள்</string>
+    <string name="settings_menu">அமைப்புகள்</string>
+    <string name="reward_alerts_banner">30-நாள் ஸ்வெட்டர் பரிசு அறிவிப்புகள்</string>
+
+    <!-- Student Dashboard -->
+    <string name="student_dashboard_title">மாணவர் முகப்பு</string>
+    <string name="student_hero_subtitle">Al-Fajr Squad உறுப்பினர்</string>
+    <string name="welcome_student">அஸ்ஸலாமு அலைக்கும், %1$s!</string>
+    <string name="current_fajr_coins">தற்போதைய பஜ்ர் நாணயங்கள்</string>
+    <string name="coins_unit">பஜ்ர் நாணயங்கள்</string>
+    <string name="coins_rule_summary">வருகை: +%1$d | வராதது: %2$d | அனுமதி விடுப்பு: %3$d | போனஸ் இல்லை</string>
+    <string name="today_status_title">இன்றைய பஜ்ர் நிலை</string>
+    <string name="status_present">வந்தார்</string>
+    <string name="status_absent">வரவில்லை</string>
+    <string name="status_approved_leave">அனுமதி விடுப்பு</string>
+    <string name="status_not_marked">இன்னும் குறிக்கப்படவில்லை</string>
+    <string name="consecutive_streak_title">தொடர் பஜ்ர் வருகை</string>
+    <string name="streak_days_count">%1$d நாட்கள்</string>
+    <string name="sweater_progress_title">30-நாள் ஸ்வெட்டர் முன்னேற்றம்</string>
+    <string name="sweater_progress_days">%1$d / 30 தொடர் நாட்கள்</string>
+    <string name="reward_status_title">ஸ்வெட்டர் பரிசு நிலை</string>
+    <string name="reward_locked">பூட்டப்பட்டுள்ளது</string>
+    <string name="reward_unlocked">திறக்கப்பட்டது</string>
+    <string name="reward_delivered">வழங்கப்பட்டது</string>
+    <string name="recent_attendance_title">சமீபத்திய பஜ்ர் வருகை</string>
+    <string name="view_all">அனைத்தும் பார்</string>
+    <string name="my_profile">என் சுயவிவரம்</string>
+    <string name="coins_history_menu">நாணய வரலாறு</string>
+    <string name="streak_progress_menu">30-நாள் தொடர்</string>
+
+    <!-- Manual Student Registration -->
+    <string name="register_student_title">கைமுறை மாணவர் பதிவு</string>
+    <string name="owner_registration_banner">உரிமையாளர் பதிவு மட்டும்: மாணவர் மற்றும் பாதுகாவலர் விவரங்களை உள்ளிட்டு கணக்கை உருவாக்கவும்.</string>
+    <string name="student_full_name">மாணவரின் முழுப் பெயர் *</string>
+    <string name="student_age">வயது (ஆண்டுகள்) *</string>
+    <string name="guardian_name">பெற்றோர் / பாதுகாவலர் பெயர் *</string>
+    <string name="guardian_phone">பாதுகாவலர் தொலைபேசி எண் *</string>
+    <string name="guardian_consent_label">மஸ்ஜித் பஜ்ர் வருகைப் பதிவிற்கு பெற்றோர் / பாதுகாவலர் சம்மதம் பெறப்பட்டது என்பதை உறுதி செய்கிறேன்.</string>
+    <string name="guardian_consent_required">பாதுகாவலர் சம்மதம் அவசியம்.</string>
+    <string name="create_student_button">மாணவர் கணக்கை உருவாக்கு</string>
+    <string name="credentials_generated_title">மாணவர் உள்நுழைவு விவரங்கள்</string>
+    <string name="credentials_generated_note">இந்த உள்நுழைவு விவரங்களை மாணவர்/பாதுகாவலரிடம் பாதுகாப்பாகப் பகிரவும். தற்காலிக கடவுச்சொல் ஒரு முறை மட்டுமே காட்டப்படும்.</string>
+    <string name="student_name_label">மாணவர் பெயர்</string>
+    <string name="student_code_label">மாணவர் குறியீடு</string>
+    <string name="login_email_label">உள்நுழைவு மின்னஞ்சல்</string>
+    <string name="temp_password_label">தற்காலிக கடவுச்சொல்</string>
+
+    <!-- Student List & Profile -->
+    <string name="student_list_title">பதிவு செய்த மாணவர்கள்</string>
+    <string name="search_students_hint">பெயர் அல்லது குறியீட்டால் தேடுக</string>
+    <string name="active_badge">செயலில்</string>
+    <string name="inactive_badge">செயலற்றது</string>
+    <string name="student_profile_title">மாணவர் சுயவிவரம்</string>
+    <string name="edit_student_details">மாணவர் விவரங்களைத் திருத்து</string>
+    <string name="student_active_toggle">செயலில் உள்ள மாணவர்</string>
+    <string name="total_present_label">மொத்த வருகை</string>
+    <string name="total_absent_label">மொத்த விடுப்பு</string>
+    <string name="best_streak_label">சிறந்த தொடர்</string>
+    <string name="readonly_student_note">மாணவர்கள் வருகை, பஜ்ர் நாணயங்கள் அல்லது பரிசுகளை மாற்ற முடியாது.</string>
+    <string name="student_coin_balance_label">மொத்த பஜ்ர் நாணய இருப்பு</string>
+    <string name="coin_balance_column_label">நாணய இருப்பு</string>
+    <string name="view_coin_history">நாணய பரிவர்த்தனை வரலாறு பார்</string>
+
+    <!-- Daily Fajr Attendance -->
+    <string name="daily_attendance_title">தினசரி பஜ்ர் வருகை</string>
+    <string name="attendance_date_label">வருகை தேதி</string>
+    <string name="change_date">தேதியை மாற்று</string>
+    <string name="open_session_for_date">பஜ்ர் அமர்வைத் திற (%1$s)</string>
+    <string name="open_today_session">இன்றைய பஜ்ர் அமர்வைத் திற</string>
+    <string name="save_attendance">குறித்த வருகையை சேமி</string>
+    <string name="close_session_button">அமர்வை மூடு (மீதமுள்ளவர்கள் வராதவர்களாக குறிக்கப்படுவர்)</string>
+    <string name="close_session_confirm_title">பஜ்ர் அமர்வை மூடவா?</string>
+    <string name="close_session_confirm_body">குறிக்கப்படாத மீதமுள்ள %1$d மாணவர்கள் தானாகவே வரவில்லை (%2$s பஜ்ர் நாணயங்கள்) எனக் குறிக்கப்படுவர். தொடரவா?</string>
+    <string name="already_marked_hint">ஏற்கனவே சேமிக்கப்பட்டது. திருத்த வருகை வரலாறு திரைக்குச் செல்லவும்.</string>
+    <string name="submitted_at_label">பதிவு நேரம்: %1$s</string>
+    <string name="manual_only_notice">உரிமையாளர் எந்த நேரத்திலும் தேர்ந்தெடுத்த தேதிக்கு பஜ்ர் வருகையைக் குறிக்கலாம். வந்தார் = +%1$d, வரவில்லை = %2$d, அனுமதி விடுப்பு = %3$d.</string>
+
+    <!-- Attendance History & Correction -->
+    <string name="attendance_history_title">பஜ்ர் வருகை வரலாறு</string>
+    <string name="correct_attendance">வருகை திருத்தம்</string>
+    <string name="new_status_label">புதிய நிலை</string>
+    <string name="correction_reason_label">கட்டாயத் திருத்தக் காரணம் *</string>
+    <string name="correction_reason_hint">இந்த வருகைப் பதிவு ஏன் திருத்தப்படுகிறது என்பதைக் குறிப்பிடவும்</string>
+    <string name="audit_history_title">திருத்த தணிக்கை வரலாறு</string>
+    <string name="filter_all">அனைத்தும்</string>
+
+    <!-- Coins History -->
+    <string name="coins_history_title">பஜ்ர் நாணய வரலாறு</string>
+    <string name="strict_coins_banner">தற்போதைய விதி: +%1$d (வந்தார்), %2$d (வரவில்லை), %3$d (அனுமதி விடுப்பு). போனஸ் நாணயங்கள் இல்லை.</string>
+    <string name="student_coins_readonly_banner">பார்வை மட்டும்: மஸ்ஜித் உரிமையாளர் பஜ்ர் வருகையைப் பதிவு செய்யும் போது மட்டுமே நாணயங்கள் புதுப்பிக்கப்படும்.</string>
+    <string name="voided_tag">திருத்தப்பட்டது / ரத்து</string>
+    <string name="tx_desc_present">பஜ்ர் வருகை: நாணயங்கள் சேர்க்கப்பட்டது</string>
+    <string name="tx_desc_absent">பஜ்ர் வராதது: நாணயங்கள் கழிக்கப்பட்டது</string>
+    <string name="tx_desc_approved_leave">அனுமதி விடுப்பு: நாணயங்கள் கழிக்கப்பட்டது</string>
+
+    <!-- Streak Progress -->
+    <string name="streak_screen_title">30-நாள் பஜ்ர் தொடர்</string>
+    <string name="streak_rule_explanation">தொடர்ந்து 30 நாட்கள் மஸ்ஜிதில் பஜ்ர் தொழுகையில் கலந்து கொண்டால் ஒரு ஸ்வெட்டர் பரிசு திறக்கப்படும். போனஸ் நாணயங்கள் இல்லை.</string>
+    <string name="completed_cycles_label">பெற்ற 30-நாள் ஸ்வெட்டர்கள்: %1$d</string>
+    <string name="days_remaining_label">அடுத்த ஸ்வெட்டருக்கு இன்னும் %1$d தொடர் நாட்கள் தேவை</string>
+
+    <!-- Sweater Rewards -->
+    <string name="sweater_rewards_title">ஸ்வெட்டர் பரிசுகள்</string>
+    <string name="mark_delivered">வழங்கப்பட்டது என குறி</string>
+    <string name="delivery_notes_label">வழங்கல் குறிப்பு (விருப்பம்)</string>
+    <string name="delivered_on">%1$s அன்று வழங்கப்பட்டது</string>
+    <string name="unlocked_on">%1$s அன்று திறக்கப்பட்டது</string>
+    <string name="sweater_only_notice">30 தொடர் பஜ்ர் நாட்களுக்கு ஒரு ஸ்வெட்டர் மட்டுமே பரிசு. போனஸ் நாணயங்கள் கிடையாது.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">அறிவிப்புகள்</string>
+    <string name="mark_read">படித்ததாக குறி</string>
+
+    <!-- Settings -->
+    <string name="settings_title">மஸ்ஜித் அமைப்புகள்</string>
+    <string name="mosque_name_en">மஸ்ஜித் பெயர் (ஆங்கிலம்)</string>
+    <string name="mosque_name_ta">மஸ்ஜித் பெயர் (தமிழ்)</string>
+    <string name="mosque_timezone">மஸ்ஜித் நேர மண்டலம் (IANA)</string>
+    <string name="fajr_start_time">பஜ்ர் அமர்வு தொடக்கம் (HH:mm)</string>
+    <string name="fajr_end_time">பஜ்ர் அமர்வு முடிவு (HH:mm)</string>
+    <string name="auto_close_label">குறிக்கப்படாத மாணவர்கள் குறிப்பு</string>
+    <string name="save_settings">அமைப்புகளை சேமி</string>
+    <string name="app_language_setting">செயலி மொழி</string>
+    <string name="app_theme_setting">செயலி தீம் (Theme)</string>
+    <string name="theme_system">சாதன இயல்புநிலை (System Default)</string>
+    <string name="theme_light">வெளிச்ச பயன்முறை (Light Mode)</string>
+    <string name="theme_dark">இருள் பயன்முறை (Dark Mode)</string>
+    <string name="theme_dialog_title">தீமைத் தேர்ந்தெடுக்கவும்</string>
+
+    <!-- Coin Settings -->
+    <string name="coin_settings_title">நாணய அமைப்புகள்</string>
+    <string name="coin_settings_subtitle">எதிர்கால பஜ்ர் வருகைப் பதிவுகளுக்கான நாணய மதிப்புகளை அமைக்கவும்.</string>
+    <string name="active_coin_settings_title">தற்போதைய செயலில் உள்ள மதிப்புகள்</string>
+    <string name="present_coins_label">வருகைக்கு வழங்கப்படும் நாணயங்கள் (+)</string>
+    <string name="absent_deduction_label">வராததற்கு கழிக்கப்படும் நாணயங்கள் (-)</string>
+    <string name="approved_leave_deduction_label">அனுமதி விடுப்புக்கு கழிக்கப்படும் நாணயங்கள் (-)</string>
+    <string name="save_coin_settings">நாணய அமைப்புகளை சேமி</string>
+    <string name="coin_settings_future_note">இந்த மாற்றங்கள் எதிர்கால வருகைப் பதிவுகளுக்கு மட்டுமே பொருந்தும். பழைய நாணய இருப்புகள் மற்றும் வரலாறு மாற்றப்படாது.</string>
+    <string name="coin_settings_invalid_error">வருகை நாணயங்கள் 1–1000 ஆகவும், கழிப்பு 0–1000 ஆகவும் இருக்க வேண்டும்.</string>
+    <string name="coin_settings_summary_row">வருகை +%1$d • வராதது %2$d • விடுப்பு %3$d</string>
+
+    <!-- Multi-Owner Management -->
+    <string name="add_owner_title">உரிமையாளர் சேர்</string>
+    <string name="manage_owners_menu">உரிமையாளர்களை சேர் / நிர்வகி</string>
+    <string name="add_owner_subtitle">Al-Fajr Squad மஸ்ஜிதை நிர்வகிக்க மற்றொரு அங்கீகரிக்கப்பட்ட உரிமையாளர் கணக்கை உருவாக்கவும்.</string>
+    <string name="owner_full_name_label">உரிமையாளர் முழுப் பெயர் *</string>
+    <string name="owner_email_label">உரிமையாளர் மின்னஞ்சல் *</string>
+    <string name="create_owner_button">உரிமையாளர் கணக்கை உருவாக்கு</string>
+    <string name="owner_credentials_title">உரிமையாளர் கணக்கு உருவாக்கப்பட்டது</string>
+    <string name="owner_credentials_note">இந்த உள்நுழைவு விவரங்களை புதிய மஸ்ஜித் உரிமையாளருடன் பாதுகாப்பாகப் பகிரவும். தற்காலிக கடவுச்சொல் ஒரு முறை மட்டுமே காட்டப்படும்.</string>
+    <string name="current_owners_title">அங்கீகரிக்கப்பட்ட மஸ்ஜித் உரிமையாளர்கள்</string>
+    <string name="admin_activity_title">சமீபத்திய உரிமையாளர் செயல்பாடுகள்</string>
+    <string name="invalid_owner_name_error">உரிமையாளர் பெயர் குறைந்தது 2 எழுத்துகள் இருக்க வேண்டும்.</string>
+    <string name="owner_badge">உரிமையாளர்</string>
+    <string name="attendance_calendar_title">வருகை நாட்காட்டி</string>
+    <string name="calendar_previous_month">முந்தைய மாதம்</string>
+    <string name="calendar_next_month">அடுத்த மாதம்</string>
+    <string name="calendar_selected_date">தேர்ந்தெடுத்த தேதி: %1$s</string>
+    <string name="calendar_coins">நாணய மாற்றம்: %1$s</string>
+    <string name="calendar_legend">பச்சை: வந்தார் • சிவப்பு: வரவில்லை • மஞ்சள்: அனுமதி விடுப்பு • வட்டம் இல்லை: குறிக்கப்படவில்லை</string>
+    <string name="student_gmail_label">உண்மையான ஜிமெயில் (கடவுச்சொல் மீட்டமைக்க)</string>
+    <string name="student_gmail_hint">student@gmail.com (விருப்பம்)</string>
+    <string name="generate_temp_password_button">தற்காலிக கடவுச்சொல்லை உருவாக்கு</string>
+    <string name="temp_password_dialog_title">தற்காலிக கடவுச்சொல் உருவாக்கப்பட்டது</string>
+    <string name="temp_password_dialog_subtitle">இந்த தற்காலிக கடவுச்சொல்லை மாணவருடன் பாதுகாப்பாகப் பகிரவும். இதைப் பயன்படுத்தி மாணவரின் கணக்கை அணுகலாம்.</string>
+    <string name="share_password">கடவுச்சொல்லைப் பகிர்</string>
+    <string name="generate_temp_password_confirm_title">தற்காலிக கடவுச்சொல்லை உருவாக்கவா?</string>
+    <string name="generate_temp_password_confirm_message">%1$s-க்கு புதிய தற்காலிக கடவுச்சொல்லை உருவாக்கவா? இது முந்தைய கடவுச்சொல்லை மாற்றிவிடும்.</string>
+</resources>

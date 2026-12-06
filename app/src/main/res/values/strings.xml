@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Al-Fajr Squad</string>
+    <string name="notification_channel_id">fajr_champions_channel</string>
+    <string name="notification_channel_name">Al-Fajr Squad Updates</string>
+    <string name="notification_channel_desc">Daily Fajr attendance and 30-day sweater reward alerts</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="done">Done</string>
+    <string name="confirm">Confirm</string>
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="search">Search</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="logout">Logout</string>
+    <string name="fajr_only_badge">FAJR PRAYER ONLY</string>
+    <string name="no_data">No records found yet.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="config_missing_title">Supabase Configuration Needed</string>
+    <string name="config_missing_body">Set SUPABASE_URL and SUPABASE_ANON_KEY in local.properties and rebuild the app.</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Rise for Fajr. Build Your Streak.</string>
+    <string name="splash_mosque_label">Single Mosque Fajr Tracker</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome to Al-Fajr Squad</string>
+    <string name="login_subtitle">Sign in with your Mosque Owner or Student account</string>
+    <string name="email_label">Email or Student Login ID</string>
+    <string name="password_label">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="no_public_signup_note">Student accounts are created only by the Mosque Owner. Public registration is disabled.</string>
+    <string name="change_language">Language / மொழி</string>
+    <string name="role_owner">Owner</string>
+    <string name="role_student">Student</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_subtitle">Enter your registered email address to receive a password reset link.</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="forgot_password_success_msg">If an account with that email exists, a password reset link has been sent. Please check your email inbox.</string>
+    <string name="invalid_email_error">Please enter a valid email address.</string>
+    <string name="back_to_login">Back to Login</string>
+
+    <!-- Language Selection -->
+    <string name="language_screen_title">Select Language</string>
+    <string name="language_screen_subtitle">Tamil is the default language. You can switch anytime.</string>
+    <string name="language_tamil">தமிழ் (Tamil)</string>
+    <string name="language_tamil_desc">Default mosque app language</string>
+    <string name="language_english">English</string>
+    <string name="language_english_desc">Switch interface to English</string>
+    <string name="language_continue">Continue</string>
+
+    <!-- Owner Dashboard -->
+    <string name="owner_dashboard_title">Owner Dashboard</string>
+    <string name="owner_command_center">Mosque Owner Command Center</string>
+    <string name="total_students">Total Students</string>
+    <string name="present_today">Present Today</string>
+    <string name="absent_today">Absent Today</string>
+    <string name="pending_sweaters">Pending Sweaters</string>
+    <string name="today_fajr_session">Today\'s Fajr Session</string>
+    <string name="session_open">Session Open</string>
+    <string name="session_closed">Session Closed</string>
+    <string name="session_not_opened">Not Opened Yet</string>
+    <string name="attendance_completion">Completion: %1$d / %2$d marked</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="mark_fajr_attendance">Mark Fajr Attendance</string>
+    <string name="register_student">Register Student</string>
+    <string name="students_list_menu">Students List</string>
+    <string name="attendance_history_menu">Attendance History</string>
+    <string name="sweater_rewards_menu">Sweater Rewards</string>
+    <string name="notifications_menu">Notifications</string>
+    <string name="settings_menu">Settings</string>
+    <string name="reward_alerts_banner">30-Day Sweater Reward Alerts</string>
+
+    <!-- Student Dashboard -->
+    <string name="student_dashboard_title">Student Dashboard</string>
+    <string name="student_hero_subtitle">Al-Fajr Squad Member</string>
+    <string name="welcome_student">Assalamu Alaikum, %1$s!</string>
+    <string name="current_fajr_coins">Current Fajr Coins</string>
+    <string name="coins_unit">Fajr Coins</string>
+    <string name="coins_rule_summary">Present: +%1$d coins | Absent: %2$d coins | Approved Leave: %3$d coins | No bonus coins</string>
+    <string name="today_status_title">Today\'s Fajr Status</string>
+    <string name="status_present">Present</string>
+    <string name="status_absent">Absent</string>
+    <string name="status_approved_leave">Approved Leave</string>
+    <string name="status_not_marked">Not Marked Yet</string>
+    <string name="consecutive_streak_title">Consecutive Fajr Streak</string>
+    <string name="streak_days_count">%1$d Days</string>
+    <string name="sweater_progress_title">30-Day Sweater Progress</string>
+    <string name="sweater_progress_days">%1$d / 30 Consecutive Days</string>
+    <string name="reward_status_title">Sweater Reward Status</string>
+    <string name="reward_locked">Locked</string>
+    <string name="reward_unlocked">Unlocked</string>
+    <string name="reward_delivered">Delivered</string>
+    <string name="recent_attendance_title">Recent Fajr Attendance</string>
+    <string name="view_all">View All</string>
+    <string name="my_profile">My Profile</string>
+    <string name="coins_history_menu">Coins History</string>
+    <string name="streak_progress_menu">30-Day Streak</string>
+
+    <!-- Manual Student Registration -->
+    <string name="register_student_title">Manual Student Registration</string>
+    <string name="owner_registration_banner">Owner-Only Registration: Enter student and guardian details to create a student account.</string>
+    <string name="student_full_name">Student Full Name *</string>
+    <string name="student_age">Age (Years) *</string>
+    <string name="guardian_name">Parent / Guardian Name *</string>
+    <string name="guardian_phone">Guardian Phone Number *</string>
+    <string name="guardian_consent_label">I confirm Parent / Guardian consent has been obtained for mosque Fajr attendance tracking.</string>
+    <string name="guardian_consent_required">Guardian consent is required.</string>
+    <string name="create_student_button">Create Student Account</string>
+    <string name="credentials_generated_title">Student Credentials Created</string>
+    <string name="credentials_generated_note">Share these login credentials securely with the student/guardian. The temporary password is shown only once.</string>
+    <string name="student_name_label">Student Name</string>
+    <string name="student_code_label">Student Code</string>
+    <string name="login_email_label">Login Email</string>
+    <string name="temp_password_label">Temporary Password</string>
+
+    <!-- Student List & Profile -->
+    <string name="student_list_title">Registered Students</string>
+    <string name="search_students_hint">Search by name or student code</string>
+    <string name="active_badge">Active</string>
+    <string name="inactive_badge">Inactive</string>
+    <string name="student_profile_title">Student Profile</string>
+    <string name="edit_student_details">Edit Student Details</string>
+    <string name="student_active_toggle">Active Student</string>
+    <string name="total_present_label">Total Present</string>
+    <string name="total_absent_label">Total Absent</string>
+    <string name="best_streak_label">Best Streak</string>
+    <string name="readonly_student_note">Students cannot modify attendance, Fajr Coins, or rewards.</string>
+    <string name="student_coin_balance_label">Total Available Fajr Coins</string>
+    <string name="coin_balance_column_label">Coin Balance</string>
+    <string name="view_coin_history">View Coin Transaction History</string>
+
+    <!-- Daily Fajr Attendance -->
+    <string name="daily_attendance_title">Daily Fajr Attendance</string>
+    <string name="attendance_date_label">Attendance Date</string>
+    <string name="change_date">Change Date</string>
+    <string name="open_session_for_date">Open Fajr Session (%1$s)</string>
+    <string name="open_today_session">Open Today\'s Fajr Session</string>
+    <string name="save_attendance">Save Marked Attendance</string>
+    <string name="close_session_button">Close Session (Auto-Mark Unmarked Absent)</string>
+    <string name="close_session_confirm_title">Close Fajr Session?</string>
+    <string name="close_session_confirm_body">All remaining unmarked active students (%1$d) will be automatically marked Absent (%2$s Fajr Coins each). Continue?</string>
+    <string name="already_marked_hint">Already saved. Use Attendance History to correct with a mandatory reason.</string>
+    <string name="submitted_at_label">Submitted: %1$s</string>
+    <string name="manual_only_notice">Owner can mark Fajr attendance at any time for any selected date. Present = +%1$d, Absent = %2$d, Approved Leave = %3$d.</string>
+
+    <!-- Attendance History & Correction -->
+    <string name="attendance_history_title">Fajr Attendance History</string>
+    <string name="correct_attendance">Correct Attendance</string>
+    <string name="new_status_label">New Status</string>
+    <string name="correction_reason_label">Mandatory Correction Reason *</string>
+    <string name="correction_reason_hint">Explain why this attendance record is being corrected</string>
+    <string name="audit_history_title">Correction Audit Log</string>
+    <string name="filter_all">All</string>
+
+    <!-- Coins History -->
+    <string name="coins_history_title">Fajr Coins History</string>
+    <string name="strict_coins_banner">Active Rule: +%1$d (Present), %2$d (Absent), %3$d (Approved Leave). No bonus coins.</string>
+    <string name="student_coins_readonly_banner">View-only: Coins are updated only when the Mosque Owner records Fajr attendance.</string>
+    <string name="voided_tag">Corrected / Voided</string>
+    <string name="tx_desc_present">Present attendance: coins added</string>
+    <string name="tx_desc_absent">Absent attendance: coins deducted</string>
+    <string name="tx_desc_approved_leave">Approved Leave: coins deducted</string>
+
+    <!-- Streak Progress -->
+    <string name="streak_screen_title">30-Day Fajr Streak</string>
+    <string name="streak_rule_explanation">Attend 30 consecutive Fajr prayers at the mosque to unlock ONE Sweater reward. No bonus coins are awarded.</string>
+    <string name="completed_cycles_label">Completed 30-Day Sweaters: %1$d</string>
+    <string name="days_remaining_label">%1$d consecutive days remaining to unlock next sweater</string>
+
+    <!-- Sweater Rewards -->
+    <string name="sweater_rewards_title">Sweater Rewards</string>
+    <string name="mark_delivered">Mark Delivered</string>
+    <string name="delivery_notes_label">Delivery Note (Optional)</string>
+    <string name="delivered_on">Delivered on %1$s</string>
+    <string name="unlocked_on">Unlocked on %1$s</string>
+    <string name="sweater_only_notice">Reward is ONE Sweater only per 30 consecutive Fajr days. Zero bonus coins.</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="mark_read">Mark Read</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Mosque Settings</string>
+    <string name="mosque_name_en">Mosque Name (English)</string>
+    <string name="mosque_name_ta">Mosque Name (Tamil)</string>
+    <string name="mosque_timezone">Mosque Timezone (IANA)</string>
+    <string name="fajr_start_time">Fajr Session Start (HH:mm)</string>
+    <string name="fajr_end_time">Fajr Session End (HH:mm)</string>
+    <string name="auto_close_label">Auto-close unmarked students note</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="app_language_setting">App Language</string>
+    <string name="app_theme_setting">App Theme</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="theme_dialog_title">Select App Theme</string>
+
+    <!-- Coin Settings -->
+    <string name="coin_settings_title">Coin Settings</string>
+    <string name="coin_settings_subtitle">Configure Fajr Coins awarded or deducted for future attendance records.</string>
+    <string name="active_coin_settings_title">Currently Active Values</string>
+    <string name="present_coins_label">Present Coins Awarded (+)</string>
+    <string name="absent_deduction_label">Absent Coins Deducted (-)</string>
+    <string name="approved_leave_deduction_label">Approved Leave Coins Deducted (-)</string>
+    <string name="save_coin_settings">Save Coin Settings</string>
+    <string name="coin_settings_future_note">Changes apply to future attendance transactions only. Existing student coin balances and historical transactions will not be altered.</string>
+    <string name="coin_settings_invalid_error">Present coins must be 1–1000. Deductions must be 0–1000.</string>
+    <string name="coin_settings_summary_row">Present +%1$d • Absent %2$d • Leave %3$d</string>
+
+    <!-- Multi-Owner Management -->
+    <string name="add_owner_title">Add Owner</string>
+    <string name="manage_owners_menu">Add / Manage Owners</string>
+    <string name="add_owner_subtitle">Create another authorized Mosque Owner account for Al-Fajr Squad. All Owners share management of the same mosque.</string>
+    <string name="owner_full_name_label">Owner Full Name *</string>
+    <string name="owner_email_label">Owner Email Address *</string>
+    <string name="create_owner_button">Create Owner Account</string>
+    <string name="owner_credentials_title">Owner Account Created</string>
+    <string name="owner_credentials_note">Share these login details securely with the new Mosque Owner. The temporary password is shown only once.</string>
+    <string name="current_owners_title">Authorized Mosque Owners</string>
+    <string name="admin_activity_title">Recent Owner Activity</string>
+    <string name="invalid_owner_name_error">Owner full name must be at least 2 characters.</string>
+    <string name="owner_badge">OWNER</string>
+    <string name="attendance_calendar_title">Attendance Calendar</string>
+    <string name="calendar_previous_month">Previous month</string>
+    <string name="calendar_next_month">Next month</string>
+    <string name="calendar_selected_date">Selected date: %1$s</string>
+    <string name="calendar_coins">Coin change: %1$s</string>
+    <string name="calendar_legend">Green: Present • Red: Absent • Yellow: Approved Leave • No circle: Not marked</string>
+    <string name="student_gmail_label">Real Gmail Address (for password reset)</string>
+    <string name="student_gmail_hint">student@gmail.com (optional)</string>
+    <string name="generate_temp_password_button">Generate Temporary Password</string>
+    <string name="temp_password_dialog_title">Temporary Password Generated</string>
+    <string name="temp_password_dialog_subtitle">Share this temporary password securely with the student. Anyone who has this password can access the student\'s account.</string>
+    <string name="share_password">Share Password</string>
+    <string name="generate_temp_password_confirm_title">Generate Temporary Password?</string>
+    <string name="generate_temp_password_confirm_message">Generate a new temporary password for %1$s? This will overwrite their existing password.</string>
+</resources>

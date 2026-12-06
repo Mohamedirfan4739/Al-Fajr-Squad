@@ -1,0 +1,50 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Directory for holding captured data
+/captures/
+
+# Built binaries and temporary files
+*.class
+
+# Log files
+*.log
+
+# Android Studio & IntelliJ IDEA
+.idea/
+*.iml
+.gradle/
+.kotlin/
+
+# Build artifacts
+/build/
+**/build/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration files & credentials (MUST NOT BE UPLOADED)
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.pepk
+*.pem
+*.p12
+*.pfx
+*.key
+google-services.json
+
+# Raw design assets
+/icon/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
