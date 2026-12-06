@@ -50,6 +50,8 @@ private data class UpdaterUiState(
     val progress: DownloadProgress? = null,
     val available: AvailableUpdate? = null,
     val error: String? = null,
+    val manualCheck: Boolean = false,
+    val latestVersion: Boolean = false,
     val showInstallPermissionExplanation: Boolean = false
 )
 
@@ -80,17 +82,23 @@ class MainActivity : AppCompatActivity() {
             val state by viewModel.uiState.collectAsStateWithLifecycle()
             FajrChampionsTheme(appTheme = state.appTheme) {
                 Box(Modifier.fillMaxSize()) {
-                    FajrNavGraph(viewModel = viewModel)
+                    FajrNavGraph(
+                        viewModel = viewModel,
+                        isCheckingUpdates = updaterUiState.checking,
+                        isLatestVersion = updaterUiState.manualCheck && updaterUiState.latestVersion,
+                        updateCheckFailed = updaterUiState.manualCheck && updaterUiState.error != null,
+                        onCheckForUpdates = { checkForUpdates(manualCheck = true) }
+                    )
                     UpdaterDialogs()
 
-                    if (updaterUiState.checking) {
+                    if (updaterUiState.checking && !updaterUiState.manualCheck) {
                         Snackbar(
                             modifier = Modifier
                                 .align(Alignment.BottomCenter)
                                 .padding(16.dp)
                         ) {
                             Column {
-                                Text("Checking the latest release and APK version…")
+                                Text(getString(R.string.checking_for_updates))
                                 val progress = updaterUiState.progress
                                 val fraction = progress?.fraction
                                 if (fraction != null) {
@@ -117,13 +125,15 @@ class MainActivity : AppCompatActivity() {
                             }
                         }
                     } else {
-                        updaterUiState.error?.let { message ->
+                        updaterUiState.error?.takeIf { !updaterUiState.manualCheck }?.let {
                             Snackbar(
                                 modifier = Modifier
                                     .align(Alignment.BottomCenter)
                                     .padding(16.dp),
                                 action = {
-                                    TextButton(onClick = ::checkForUpdates) { Text("Retry") }
+                                    TextButton(onClick = { checkForUpdates(manualCheck = false) }) {
+                                        Text(getString(R.string.retry))
+                                    }
                                 },
                                 dismissAction = {
                                     TextButton(onClick = {
@@ -131,14 +141,14 @@ class MainActivity : AppCompatActivity() {
                                     }) { Text("Dismiss") }
                                 }
                             ) {
-                                Text(message)
+                                Text(getString(R.string.update_check_error))
                             }
                         }
                     }
                 }
             }
         }
-        checkForUpdates()
+        checkForUpdates(manualCheck = false)
     }
 
     override fun onResume() {
@@ -158,8 +168,9 @@ class MainActivity : AppCompatActivity() {
         updater.close()
     }
 
-    private fun checkForUpdates() {
-        updaterUiState = UpdaterUiState(checking = true)
+    private fun checkForUpdates(manualCheck: Boolean) {
+        if (updaterUiState.checking) return
+        updaterUiState = UpdaterUiState(checking = true, manualCheck = manualCheck)
         lifecycleScope.launch {
             try {
                 val result = withContext(Dispatchers.IO) {
@@ -172,12 +183,18 @@ class MainActivity : AppCompatActivity() {
                 updaterUiState = when (result) {
                     is UpdateCheckResult.Available ->
                         UpdaterUiState(available = result.update)
-                    UpdateCheckResult.UpToDate -> UpdaterUiState()
+                    UpdateCheckResult.UpToDate -> UpdaterUiState(
+                        manualCheck = manualCheck,
+                        latestVersion = manualCheck
+                    )
                 }
             } catch (cancellation: CancellationException) {
                 throw cancellation
             } catch (error: Exception) {
-                updaterUiState = UpdaterUiState(error = UpdatePolicy.errorMessage(error))
+                updaterUiState = UpdaterUiState(
+                    error = UpdatePolicy.errorMessage(error),
+                    manualCheck = manualCheck
+                )
             }
         }
     }
@@ -212,18 +229,21 @@ class MainActivity : AppCompatActivity() {
 
             update != null -> AlertDialog(
                 onDismissRequest = { dismissAvailableUpdate() },
-                title = { Text("Update Available") },
+                title = { Text(getString(R.string.update_available_title)) },
                 text = {
                     Text(
-                        "Version ${update.versionName} is ready to install. " +
-                            "The update was downloaded and verified."
+                        getString(R.string.update_available_message, update.versionName)
                     )
                 },
                 confirmButton = {
-                    TextButton(onClick = { beginInstallation(update) }) { Text("Update") }
+                    TextButton(onClick = { beginInstallation(update) }) {
+                        Text(getString(R.string.install_update))
+                    }
                 },
                 dismissButton = {
-                    TextButton(onClick = { dismissAvailableUpdate() }) { Text("Later") }
+                    TextButton(onClick = { dismissAvailableUpdate() }) {
+                        Text(getString(R.string.later))
+                    }
                 }
             )
         }

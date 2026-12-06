@@ -20,11 +20,13 @@ import androidx.compose.material.icons.filled.AdminPanelSettings
 import androidx.compose.material.icons.filled.Language
 import androidx.compose.material.icons.filled.MonetizationOn
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.SystemUpdate
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -70,6 +72,10 @@ fun SettingsScreen(
     onOpenAddOwner: () -> Unit,
     onOpenLanguage: () -> Unit,
     onSelectTheme: (AppTheme) -> Unit,
+    isCheckingUpdates: Boolean,
+    isLatestVersion: Boolean,
+    updateCheckFailed: Boolean,
+    onCheckForUpdates: () -> Unit,
     onLogout: () -> Unit,
     onClearMessages: () -> Unit
 ) {
@@ -302,6 +308,58 @@ fun SettingsScreen(
                     }",
                     color = MaterialTheme.colorScheme.onSurface
                 )
+            }
+
+            OutlinedButton(
+                onClick = onCheckForUpdates,
+                enabled = !isCheckingUpdates,
+                shape = RoundedCornerShape(12.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                if (isCheckingUpdates) {
+                    CircularProgressIndicator(
+                        modifier = Modifier.width(20.dp).height(20.dp),
+                        strokeWidth = 2.dp
+                    )
+                } else {
+                    Icon(
+                        imageVector = Icons.Default.SystemUpdate,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.primary
+                    )
+                }
+                Spacer(modifier = Modifier.padding(4.dp))
+                Text(
+                    text = stringResource(R.string.check_for_updates),
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+            }
+
+            if (isLatestVersion) {
+                Text(
+                    text = stringResource(R.string.latest_version_message),
+                    color = MaterialTheme.colorScheme.primary,
+                    style = MaterialTheme.typography.bodyMedium
+                )
+            }
+
+            if (updateCheckFailed) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Text(
+                        text = stringResource(R.string.update_check_error),
+                        color = MaterialTheme.colorScheme.error,
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.weight(1f)
+                    )
+                    TextButton(onClick = onCheckForUpdates, enabled = !isCheckingUpdates) {
+                        Text(stringResource(R.string.retry))
+                    }
+                }
             }
 
             Button(

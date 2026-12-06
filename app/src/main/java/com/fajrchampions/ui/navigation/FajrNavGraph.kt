@@ -53,6 +53,10 @@ object Routes {
 @Composable
 fun FajrNavGraph(
     viewModel: FajrViewModel,
+    isCheckingUpdates: Boolean,
+    isLatestVersion: Boolean,
+    updateCheckFailed: Boolean,
+    onCheckForUpdates: () -> Unit,
     navController: NavHostController = rememberNavController()
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
@@ -350,6 +354,10 @@ fun FajrNavGraph(
                 },
                 onOpenLanguage = { navController.navigate(Routes.LANGUAGE_SELECTION) },
                 onSelectTheme = viewModel::setAppTheme,
+                isCheckingUpdates = isCheckingUpdates,
+                isLatestVersion = isLatestVersion,
+                updateCheckFailed = updateCheckFailed,
+                onCheckForUpdates = onCheckForUpdates,
                 onLogout = { viewModel.signOut() },
                 onClearMessages = viewModel::clearMessages
             )

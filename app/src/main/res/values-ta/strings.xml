@@ -205,6 +205,14 @@
     <string name="theme_light">வெளிச்ச பயன்முறை (Light Mode)</string>
     <string name="theme_dark">இருள் பயன்முறை (Dark Mode)</string>
     <string name="theme_dialog_title">தீமைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="check_for_updates">புதுப்பிப்புகளைச் சரிபார்க்கவும்</string>
+    <string name="checking_for_updates">புதுப்பிப்புகள் சரிபார்க்கப்படுகின்றன…</string>
+    <string name="latest_version_message">நீங்கள் சமீபத்திய பதிப்பைப் பயன்படுத்துகிறீர்கள்.</string>
+    <string name="update_check_error">புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="update_available_title">புதுப்பிப்பு உள்ளது</string>
+    <string name="update_available_message">பதிப்பு %1$s நிறுவத் தயாராக உள்ளது. புதுப்பிப்பு பதிவிறக்கம் செய்யப்பட்டு சரிபார்க்கப்பட்டது.</string>
+    <string name="install_update">புதுப்பி</string>
+    <string name="later">பிறகு</string>
 
     <!-- Coin Settings -->
     <string name="coin_settings_title">நாணய அமைப்புகள்</string>
