@@ -1,4 +1,4 @@
-# FAJR CHAMPIONS – Native Android App
+# AL-FAJR SQUAD – Native Android App
 
 **FAJR CHAMPIONS** is a production-ready **native Android (Kotlin + Jetpack Compose + Material 3 + MVVM)** application for a **single mosque**, tracking **FAJR PRAYER ONLY**.
 
